@@ -1,0 +1,15 @@
+{
+  "name": "rest-api-persistance",
+  "version": "1.0.0",
+  "description": "REST API avec persistance des données",
+  "main": "server-txt.js",
+  "scripts": {
+    "start-txt": "node server-txt.js",
+    "start-xml": "node server-xml.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "xml2js": "^0.6.2"
+  }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<posts>
+  <post>
+    <id>1</id>
+    <title>First Post</title>
+    <content>Hello World</content>
+    <userId>1</userId>
+  </post>
+  <post>
+    <id>2</id>
+    <title>Second Post</title>
+    <content>REST API Example</content>
+    <userId>2</userId>
+  </post>
+</posts>
